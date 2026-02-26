@@ -6,6 +6,4 @@ SRC += matrix.c
 
 include keyboards/keychron/bluetooth/bluetooth.mk
 
-# Enable Command. In particular enable "Jump to bootloader" via `Left Shift+Right Shift+B`
-COMMAND_ENABLE = yes
 
